@@ -1,0 +1,6 @@
+Saya telah menganalisi dari situs X, dan ada beberapa komponen dapat digunakan kembali. Berikut adalah daftar komponen yang bisa digunakan kembali:
+Saya melihat bahwa halaman depan twitter / X, memiliki tiga komponen yang banyak digunakan: TweetCard, NavMenuItem, dan NewsCard. 
+Diberikan situs web ini dibangun hanya menggunakan document.querySelector () dan innerHTML, setiap komponen ini harus dikonstruksi, dirawat, dan diubah satu per satu. 
+Setiap perubahan kecil dalam fungsionalitas satu komponen akan mempunyai dampak besar pada bagian yang lain, yang membuat pembangunannya merugikan dan mengembangkan tidak layak. Dalam hal ini, Daftar Kode Penjelasan dapat memperbaiki masalah.
+
+Komponen reusable pada halaman utama X antara lain SidebarMenu, PostCard, PostHeader, MediaGallery, SearchBar, TrendingNewsPanel, dan ActionButton. Komponen-komponen ini dapat digunakan kembali di berbagai halaman dengan data yang berbeda.
